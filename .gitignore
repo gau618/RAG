@@ -1,0 +1,30 @@
+# Ignore Python virtual environments
+.venv/
+
+# Ignore node_modules
+frontend/node_modules/
+
+# Ignore Vite and other build caches
+frontend/.vite/
+frontend/.vite-temp/
+
+# Ignore Python bytecode
+langchain-ollama-elasticsearch/src/__pycache__/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+
+# Ignore Elasticsearch directory completely
+elasticsearch/
+elasticsearch/**
+
+# Ignore environment files
+*.env
+
+# Ignore PDF and other uploaded data
+langchain-ollama-elasticsearch/data/
+
+# Ignore VSCode settings
+.vscode/
